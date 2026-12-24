@@ -10,6 +10,11 @@ export interface ChangelogEntry {
 
 export const CHANGELOG: ChangelogEntry[] = [
   {
+    version: '1.12.3',
+    date: '2026-12-24',
+    notes: ['Las novedades ahora se agrupan por versión.'],
+  },
+  {
     version: '1.12.2',
     date: '2026-11-18',
     notes: ['Mejoras y arreglos.'],
